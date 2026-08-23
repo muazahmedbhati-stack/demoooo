@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#120908" />
+    <title>Papa's Pizza | Fresh. Fired. Delivered.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="brand" href="#top"><span>PAPA'S</span> PIZZA</a>
+      <nav><a href="#story">Our craft</a><a href="#menu">Menu</a><a href="#deals">Deals</a></nav>
+      <a class="nav-order" href="#menu">Order now <span>↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="intro">
+        <p class="eyebrow">Gujrat's favourite since day one</p>
+        <h1>Fresh. Fired.<br /><em>Delivered.</em></h1>
+        <p class="intro-copy">Every pizza begins with hand-stretched dough, honest ingredients and a flame-hot oven.</p>
+        <a class="pill" href="#story">Watch it come alive <span>↓</span></a>
+        <div class="scroll-hint">SCROLL TO MAKE A PIZZA <i></i></div>
+      </section>
+
+      <section id="story" class="story" aria-label="Scroll to make a pizza">
+        <div class="story-sticky">
+          <p class="progress">0<span>1</span> / 05</p>
+          <div class="story-copy">
+            <p class="eyebrow" id="stage-kicker">01 — The foundation</p>
+            <h2 id="stage-title">The dough<br />comes first.</h2>
+            <p id="stage-description">Soft, slow-proofed and stretched by hand until it is just right.</p>
+          </div>
+          <div class="pizza-stage">
+            <div class="oven-glow"></div><div class="flame">✦</div>
+            <div class="dough"></div><div class="sauce"></div><div class="cheese"></div>
+            <div class="toppings"><b>●</b><b>●</b><b>✦</b><b>●</b><b>✦</b><b>●</b></div>
+            <img class="final-pizza" src="pizza-hero.png" alt="Freshly baked Papa's pizza" />
+          </div>
+          <div class="stage-names"><span class="active">Dough</span><span>Sauce</span><span>Cheese</span><span>Toppings</span><span>Fire</span></div>
+        </div>
+      </section>
+
+      <section id="menu" class="menu-section">
+        <div class="section-head"><div><p class="eyebrow">The good stuff</p><h2>Pick your <em>favourite.</em></h2></div><p>Made fresh to order. Choose your branch at checkout and we will take it from there.</p></div>
+        <div id="filters" class="filters"></div><div id="menu-grid" class="menu-grid"></div>
+      </section>
+
+      <section id="deals" class="deals-section">
+        <div class="deal-main"><p class="eyebrow">Feed the whole table</p><h2>More pizza.<br /><em>More smiles.</em></h2><p>Hot, fresh and ready for your next gathering.</p><a class="pill light" href="#menu">See the full menu <span>→</span></a></div>
+        <div id="deal-grid" class="deal-grid"></div>
+      </section>
+
+      <section class="locations"><p class="eyebrow">We are close by</p><h2>Order from your <em>nearest branch.</em></h2><div class="branches"><button data-branch="Khawajgan, Gujrat" data-number="923167977460">Khawajgan, Gujrat <small>0316-7977460</small><span>↗</span></button><button data-branch="Jinnah, Gujrat" data-number="923304618715">Jinnah, Gujrat <small>0330-4618715</small><span>↗</span></button><button data-branch="Jhelum Branch" data-number="923374881111">Jhelum <small>0337-4881111</small><span>↗</span></button><button data-branch="Sialkot Branch" data-number="923491844408">Sialkot <small>0349-1844408</small><span>↗</span></button></div></section>
+    </main>
+    <footer><a class="brand" href="#top"><span>PAPA'S</span> PIZZA</a><p>Fresh ingredients. Big flavour. Maximum delivery radius 3 km.</p><p>© 2026 Papa's Pizza</p></footer>
+    <div id="order-modal" class="modal" aria-hidden="true"><div class="modal-box"><button class="close" aria-label="Close">×</button><p class="eyebrow">Order via WhatsApp</p><h3 id="modal-title">Choose a branch</h3><p id="modal-sub">Select where you want to order from.</p><div id="modal-branches" class="modal-branches"></div></div></div>
+    <script src="app.js"></script>
+  </body>
+</html>
